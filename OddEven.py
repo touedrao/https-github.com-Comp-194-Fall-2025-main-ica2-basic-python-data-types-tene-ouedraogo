@@ -3,3 +3,5 @@ evenSum = num [2] + num [4] + num [0]
 oddSum = num [1] + num [3] + num [5]
 print(evenSum)
 print(oddSum)
+
+
